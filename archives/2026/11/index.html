@@ -1,203 +1,418 @@
-<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>November 2026 | Hexo</title><meta name="author" content="John Doe"><meta name="copyright" content="John Doe"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta property="og:type" content="website">
-<meta property="og:title" content="November 2026">
+
+<!DOCTYPE html>
+<html
+  lang="zh-CN"
+  data-theme="light"
+  data-reveal="true"
+  data-code-mac="true"
+  data-code-copy="true"
+  data-code-language="true"
+>
+<head>
+  
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>归档 · 2026 年 11 月 · 微光笔记</title>
+<meta name="description" content="一个关于技术、折腾与日常的安静角落。记录真实的探索，也收藏偶尔闪现的灵感。">
+<meta name="author" content="Yooooui">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="归档 · 2026 年 11 月 · 微光笔记">
+<meta property="og:description" content="一个关于技术、折腾与日常的安静角落。记录真实的探索，也收藏偶尔闪现的灵感。">
 <meta property="og:url" content="http://example.com/archives/2026/11/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:locale" content="en_US">
-<meta property="og:image" content="http://example.com/img/butterfly-icon.png">
-<meta property="article:author" content="John Doe">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://example.com/img/butterfly-icon.png"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="http://example.com/archives/2026/11/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
-    (() => {
-      
-    const saveToLocal = {
-      set: (key, value, ttl) => {
-        try {
-          const data = { value }
+<meta property="og:site_name" content="微光笔记">
 
-          if (ttl != null) {
-            data.expiry = Date.now() + ttl * 86400000
-          }
+<meta name="twitter:card" content="summary_large_image">
 
-          localStorage.setItem(key, JSON.stringify(data))
-        } catch (e) {
-          console.error(e)
-        }
-      },
-      get: key => {
-        const itemStr = localStorage.getItem(key)
-        if (!itemStr) return
+<link rel="canonical" href="http://example.com/archives/2026/11/index.html">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/favicon.svg">
 
-        try {
-          const data = JSON.parse(itemStr)
-
-          if (data.expiry && Date.now() > data.expiry) {
-            localStorage.removeItem(key)
-            return
-          }
-
-          return data.value
-        } catch {
-          localStorage.removeItem(key)
-        }
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    var theme = 'light';
+    try {
+      var saved = localStorage.getItem('lumen-theme');
+      var fallback = "auto";
+      if (saved === 'dark' || saved === 'light') {
+        theme = saved;
+      } else if (fallback === 'dark' || fallback === 'light') {
+        theme = fallback;
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        theme = 'dark';
       }
-    }
+    } catch (e) {}
+    root.setAttribute('data-theme', theme);
+  })();
+</script>
 
-    const scriptCache = new Map()
-    const cssCache = new Map()
-    window.btf = {
-      saveToLocal,
-      getScript: (url, attr = {}) => {
-        if (scriptCache.has(url)) {
-          return scriptCache.get(url)
-        }
+<style>
+  :root { --accent: #c8542f; }
+  html[data-theme="dark"] { --accent: #e57a54; }
+</style>
 
-        const promise = new Promise((resolve, reject) => {
-          const script = document.createElement('script')
+<link rel="preload" href="/css/style.css?v=1.0.0" as="style">
+<link rel="stylesheet" href="/css/style.css?v=1.0.0">
 
-          script.src = url
-          script.async = true
 
-          for (const key in attr) {
-            script.setAttribute(key, attr[key])
-          }
+<meta name="generator" content="Hexo 8.1.2"></head>
+<body class="is-archive" data-root="/">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
 
-          script.onload = resolve
-          script.onerror = reject
-
-          document.head.appendChild(script)
-        })
-
-        scriptCache.set(url, promise)
-
-        return promise
-      },
-      getCSS: (url, id) => {
-        if (cssCache.has(url)) {
-          return cssCache.get(url)
-        }
-
-        const promise = new Promise((resolve, reject) => {
-          const link = document.createElement('link')
-
-          link.rel = 'stylesheet'
-          link.href = url
-
-          if (id) {
-            link.id = id
-          }
-
-          link.onload = resolve
-          link.onerror = reject
-
-          document.head.appendChild(link)
-        })
-
-        cssCache.set(url, promise)
-
-        return promise
-      },
-      addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!false && key.startsWith('pjax')) return
-        const globalFn = parent.globalFn || {}
-        globalFn[key] = globalFn[key] || {}
-        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
-        parent.globalFn = globalFn
-      }
-    }
   
-      
-      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
-      const activateDarkMode = () => {
-        document.documentElement.dataset.theme = 'dark'
-        if (metaThemeColor !== null) {
-          metaThemeColor.setAttribute('content', '#0d0d0d')
-        }
-      }
-      const activateLightMode = () => {
-        document.documentElement.dataset.theme = 'light'
-        if (metaThemeColor !== null) {
-          metaThemeColor.setAttribute('content', '#ffffff')
-        }
-      }
-
-      btf.activateDarkMode = activateDarkMode
-      btf.activateLightMode = activateLightMode
-
-      const theme = saveToLocal.get('theme')
-    
-          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="微光笔记 · 首页">
+      <span class="brand__mark" aria-hidden="true">
         
+          <svg class="icon" viewBox="0 0 36 36" width="1em" height="1em" aria-hidden="true" focusable="false"><rect x="1" y="1" width="34" height="34" rx="10.5" fill="currentColor" stroke="none"></rect><circle cx="24" cy="12.8" r="5.4" fill="var(--accent, #c8542f)" stroke="none"></circle><path d="M7 24.4c4.1-3.9 7.9-3.9 11.6 0s7.5 3.9 11 0" fill="none" stroke="var(--logo-line, #f6f3ec)" stroke-width="2.2" stroke-linecap="round"></path><path d="M7 29.4c4.1-3.5 7.9-3.5 11.6 0s7.5 3.5 11 0" fill="none" stroke="var(--logo-line, #f6f3ec)" stroke-width="1.3" stroke-linecap="round" opacity=".55"></path></svg>
+        
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">微光笔记</span>
+        <span class="brand__tag">LUMEN NOTES</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
       
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
-      }
+        <a class="nav-link" href="/">
+          <span class="nav-link__index">01</span>
+          <span class="nav-link__text">首页</span>
+        </a>
+      
+        <a class="nav-link is-active" href="/archives/" aria-current=&#34;page&#34;>
+          <span class="nav-link__index">02</span>
+          <span class="nav-link__text">归档</span>
+        </a>
+      
+        <a class="nav-link" href="/categories/">
+          <span class="nav-link__index">03</span>
+          <span class="nav-link__text">分类</span>
+        </a>
+      
+        <a class="nav-link" href="/tags/">
+          <span class="nav-link__index">04</span>
+          <span class="nav-link__text">标签</span>
+        </a>
+      
+    </nav>
+
+    <div class="header-actions">
+      
+      <button class="action-btn search-trigger" type="button" data-search-open aria-label="搜索文章">
+        <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+        <span class="search-trigger__text">搜索</span>
+        <kbd class="search-trigger__kbd">Ctrl K</kbd>
+      </button>
+      
+      
+      <button class="action-btn icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色模式" title="切换深浅色模式">
+        <span class="theme-toggle__icon theme-toggle__icon--sun"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"></path></svg></span>
+        <span class="theme-toggle__icon theme-toggle__icon--moon"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"></path></svg></span>
+      </button>
+      
+      <button class="action-btn icon-btn menu-toggle" type="button" data-menu-toggle aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-toggle__open"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></span>
+        <span class="menu-toggle__close"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"></path></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+  <main id="main-content" class="site-main">
     
+<section class="page-hero page-hero--archive">
+  <div class="page-hero__bg" aria-hidden="true"><span></span></div>
+  <div class="container page-hero__inner">
+    <div class="page-hero__copy" data-reveal>
+      <p class="eyebrow">ARCHIVE · 2026</p>
+      <h1 class="page-hero__title">2026 年 11 月</h1>
+      <p class="page-hero__desc">
+        
+          回看这段时间留下的文字，每一篇都是当时的自己。
+        
+      </p>
+    </div>
+    <div class="page-hero__stats" data-reveal style="--reveal-delay: 120ms">
+      <div class="page-hero__stat">
+        <strong>02</strong>
+        <span>全部文章</span>
+      </div>
+      <div class="page-hero__stat">
+        <strong>01</strong>
+        <span>记录年份</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section archive-section">
+  <div class="container">
+    
+    <div class="archive">
       
-    const detectApple = () => {
-      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
-  
-    })()
-  </script><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: undefined,
-  translate: undefined,
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
-  copy: {
-    success: 'Copy Successful',
-    error: 'Copy Failed',
-    noSupport: 'Browser Not Supported'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: 'Just now',
-    min: 'minutes ago',
-    hour: 'hours ago',
-    day: 'days ago',
-    month: 'months ago'
-  },
-  copyright: undefined,
-  lightbox: 'null',
-  Snackbar: undefined,
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
-    buttonText: 'Load More'
-  },
-  isPhotoFigcaption: false,
-  islazyloadPlugin: false,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: false,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: 'November 2026',
-  isHighlightShrink: false,
-  isToc: false,
-  pageType: 'archive'
-}</script><meta name="generator" content="Hexo 8.1.2"></head><body><div class="page" id="body-wrap"><header class="not-home-page" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">Hexo</span></a></span><div id="menus"></div></nav><div id="page-site-info"><h1 id="site-title">November 2026</h1></div></header><main class="layout" id="content-inner"><div id="archive"><div class="article-sort-title">All Articles - 2</div><div class="article-sort"><div class="article-sort-item year">2026</div><div class="article-sort-item no-article-cover"><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-11-26T12:05:40.000Z" title="Created 2026-11-26 20:05:40">2026-11-26</time></div><a class="article-sort-item-title" href="/2026/11/26/openlist/" title="openlist的cloudflare部署，以及和雨云对象存储连接">openlist的cloudflare部署，以及和雨云对象存储连接</a></div></div><div class="article-sort-item no-article-cover"><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-11-26T12:02:45.021Z" title="Created 2026-11-26 20:02:45">2026-11-26</time></div><a class="article-sort-item-title" href="/2026/11/26/hello-world/" title="Hello World">Hello World</a></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/butterfly-icon.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">John Doe</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">2</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">2</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>Announcement</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>Recent Posts</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/26/openlist/" title="openlist的cloudflare部署，以及和雨云对象存储连接">openlist的cloudflare部署，以及和雨云对象存储连接</a><time datetime="2026-11-26T12:05:40.000Z" title="Created 2026-11-26 20:05:40">2026-11-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/26/hello-world/" title="Hello World">Hello World</a><time datetime="2026-11-26T12:02:45.021Z" title="Created 2026-11-26 20:02:45">2026-11-26</time></div></div></div></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>Tags</span></div><div class="card-tag-cloud"><a href="/tags/cloudflare/" style="font-size: 1.1em; color: #999">cloudflare</a> <a href="/tags/openlist/" style="font-size: 1.1em; color: #999">openlist</a></div></div><div class="card-widget card-archives">
-    <div class="item-headline"><i class="fas fa-archive"></i><span>Archives</span></div>
-  
-    <ul class="card-archive-list">
+      <section class="archive-year" aria-label="2026 年 · 11 月">
+        <header class="archive-year__head" data-reveal>
+          <h2 class="archive-year__label">2026 年 · 11 月</h2>
+          <span class="archive-year__line" aria-hidden="true"></span>
+          <span class="archive-year__count">01 篇</span>
+        </header>
+
+        <ol class="archive-list">
+          
+          <li data-reveal style="--reveal-delay: 0ms">
+            <a class="archive-item" href="/2026/11/26/openlist/">
+              <time class="archive-item__date" datetime="2026-11-26T12:05:40.000Z">
+                <span class="archive-item__day">26</span>
+                <span class="archive-item__ym">2026.11</span>
+              </time>
+              <span class="archive-item__body">
+                <span class="archive-item__title">openlist的cloudflare部署，以及和雨云对象存储连接</span>
+                <span class="archive-item__excerpt">参考 Openlist部署 OpenlistCFW配置 等文档 以及 元宝小巧思 碰上雨云双11免费的对象存储优惠券，免费白嫖了一个对象存储，并以此记录自己…</span>
+                
+                <span class="archive-item__tags">
+                  
+                    <span class="archive-item__tag">#openlist</span>
+                  
+                    <span class="archive-item__tag">#cloudflare</span>
+                  
+                </span>
+                
+              </span>
+              <span class="archive-item__end">
+                <span class="archive-item__read"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.2 2"></path></svg><span>3 分钟</span></span>
+                <span class="archive-item__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+              </span>
+            </a>
+          </li>
+          
+        </ol>
+      </section>
       
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/11/">
-            <span class="card-archive-list-date">
-              November 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
+    </div>
+    
+
+    
+  </div>
+</section>
+
+  </main>
+
+  
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cta" data-reveal>
+      <div>
+        <p class="eyebrow">KEEP WRITING, KEEP SHINING</p>
+        <p class="footer-cta__line">把零散的灵感，写成一束微光。</p>
+      </div>
+      <a class="footer-cta__top" href="#top" data-to-top aria-label="回到页面顶部">
+        <span>回到顶部</span>
+        <span class="footer-cta__circle"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></span>
+      </a>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="/" aria-label="微光笔记 · 首页">
+          <span class="brand__mark" aria-hidden="true">
+            
+              <svg class="icon" viewBox="0 0 36 36" width="1em" height="1em" aria-hidden="true" focusable="false"><rect x="1" y="1" width="34" height="34" rx="10.5" fill="currentColor" stroke="none"></rect><circle cx="24" cy="12.8" r="5.4" fill="var(--accent, #c8542f)" stroke="none"></circle><path d="M7 24.4c4.1-3.9 7.9-3.9 11.6 0s7.5 3.9 11 0" fill="none" stroke="var(--logo-line, #f6f3ec)" stroke-width="2.2" stroke-linecap="round"></path><path d="M7 29.4c4.1-3.5 7.9-3.5 11.6 0s7.5 3.5 11 0" fill="none" stroke="var(--logo-line, #f6f3ec)" stroke-width="1.3" stroke-linecap="round" opacity=".55"></path></svg>
+            
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">微光笔记</span>
+            <span class="brand__tag">LUMEN NOTES</span>
+          </span>
+        </a>
+        <p class="footer-brand__desc">一个关于技术、折腾与日常的安静角落。记录真实的探索，也收藏偶尔闪现的灵感。</p>
+        
+        <div class="footer-social">
+          
+            <a class="social-link" href="https://github.com/Yooooui" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.5 13.5a4.5 4.5 0 0 0 6.4 0l2.1-2.1a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"></path><path d="M13.5 10.5a4.5 4.5 0 0 0-6.4 0l-2.1 2.1a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"></path></svg>
+              <span>GitHub</span>
+              <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+            </a>
+          
+        </div>
+        
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-col__title">导航</h2>
+        <ul class="footer-links">
+          
+            <li><a href="/">首页</a></li>
+          
+            <li><a href="/archives/">归档</a></li>
+          
+            <li><a href="/categories/">分类</a></li>
+          
+            <li><a href="/tags/">标签</a></li>
+          
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-col__title">话题</h2>
+        <ul class="footer-links">
+          
+            
+              <li><a href="/tags/cloudflare/"><span class="footer-links__hash">#</span>cloudflare</a></li>
+            
+              <li><a href="/tags/openlist/"><span class="footer-links__hash">#</span>openlist</a></li>
+            
+          
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col--note">
+        <h2 class="footer-col__title">关于</h2>
+        <p>这里没有算法，也没有喧嚣。<br>只有一些认真写下的文字，<br>和恰好路过这里的你。</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Yooooui. 保留所有权利。</p>
+      <p class="footer-bottom__tech">
+        
+        Powered by <a href="https://hexo.io" target="_blank" rel="noopener noreferrer">Hexo</a>
+        <span class="footer-bottom__sep">·</span>
+        
+        <span>Theme <strong>Lumen</strong></span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="回到顶部" title="回到顶部">
+  <svg class="back-to-top__ring" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="back-to-top__track" cx="24" cy="24" r="21"></circle>
+    <circle class="back-to-top__bar" id="back-to-top-bar" cx="24" cy="24" r="21"></circle>
+  </svg>
+  <span class="back-to-top__icon"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></span>
+</button>
+
+  
+<div class="search-modal" id="search-modal" aria-hidden="true">
+  <div class="search-modal__backdrop" data-search-close></div>
+  <div class="search-modal__panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title">搜索文章</h2>
+    <div class="search-modal__bar">
+      <span class="search-modal__icon"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg></span>
+      <input
+        class="search-modal__input"
+        id="search-input"
+        type="search"
+        placeholder="搜索文章、标签或关键词…"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        aria-label="搜索文章"
+        aria-controls="search-results"
+      >
+      <button class="search-modal__esc" type="button" data-search-close aria-label="关闭搜索">
+        <kbd>ESC</kbd>
+      </button>
+    </div>
+    <div class="search-modal__body">
+      <div class="search-modal__status" id="search-status" aria-live="polite"></div>
+      <div class="search-results" id="search-results" role="listbox" aria-label="搜索结果"></div>
+    </div>
+    <div class="search-modal__foot">
+      <div class="search-modal__hints">
+        <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+        <span><kbd>Enter</kbd> 打开</span>
+        <span><kbd>Esc</kbd> 关闭</span>
+      </div>
+      <span class="search-modal__brand">Lumen Search</span>
+    </div>
+  </div>
+</div>
+
+
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="图片预览">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="关闭图片预览"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="上一张"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="下一张"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav__backdrop" data-menu-close></div>
+  <nav class="mobile-nav__panel" aria-label="移动端导航">
+    <p class="eyebrow mobile-nav__eyebrow">NAVIGATION</p>
+    <ul class="mobile-nav__list">
+      
+      <li>
+        <a class="mobile-nav__link" href="/">
+          <span class="mobile-nav__no">01</span>
+          <span class="mobile-nav__label">首页</span>
+          <span class="mobile-nav__arrow"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+        </a>
+      </li>
+      
+      <li>
+        <a class="mobile-nav__link is-active" href="/archives/" aria-current=&#34;page&#34;>
+          <span class="mobile-nav__no">02</span>
+          <span class="mobile-nav__label">归档</span>
+          <span class="mobile-nav__arrow"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+        </a>
+      </li>
+      
+      <li>
+        <a class="mobile-nav__link" href="/categories/">
+          <span class="mobile-nav__no">03</span>
+          <span class="mobile-nav__label">分类</span>
+          <span class="mobile-nav__arrow"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+        </a>
+      </li>
+      
+      <li>
+        <a class="mobile-nav__link" href="/tags/">
+          <span class="mobile-nav__no">04</span>
+          <span class="mobile-nav__label">标签</span>
+          <span class="mobile-nav__arrow"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+        </a>
+      </li>
       
     </ul>
-  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>Website Info</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">Article Count :</div><div class="item-count">2</div></div><div class="webinfo-item"><div class="item-name">Unique Visitors :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">Page Views :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">Last Update :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-11-29T06:31:16.210Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By John Doe</span><span class="framework-info"><span>Framework </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>Theme </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.2</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="Toggle Between Light and Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle Between Single-column and Double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="Settings"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="Back to Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.2"></script><script src="/js/main.js?v=5.7.2"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
+
+    <div class="mobile-nav__foot">
+      
+      <button class="mobile-nav__search" type="button" data-search-open>
+        <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+        <span>搜索文章、标签或关键词…</span>
+      </button>
+      
+      <div class="mobile-nav__meta">
+        <span>© 2026 Yooooui</span>
+        <span>Lumen Theme</span>
+      </div>
+    </div>
+  </nav>
+</div>
+
+
+  <script src="/js/main.js?v=1.0.0" defer></script>
+  
+</body>
+</html>
